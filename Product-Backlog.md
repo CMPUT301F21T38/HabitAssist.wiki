@@ -1,6 +1,6 @@
 Total Story Points: 100 <br/>
 Completed Story Points: 0<br/>
-To Complete by Part 3 Half-way Checkpoint: 50 <br/>
+To Complete by Part 3 Half-way Checkpoint: 50 (starting with higher value tasks first)<br/>
 <br/>
 Link to Issues backlog: https://github.com/CMPUT301F21T38/HabitAssist/issues
 
