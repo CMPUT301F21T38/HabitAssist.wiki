@@ -11,3 +11,9 @@ Welcome to the HabitAssist wiki!
 | Waseem Hossain | whossain@ualberta.ca |
 | Jacob Libbus   | libbus@ualberta.ca   |
 
+## MEETING MINUTES
+(TO DO)
+## PROJECT MILESTONES
+1. PART - 1
+
+
