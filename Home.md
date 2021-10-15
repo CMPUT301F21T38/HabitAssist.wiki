@@ -16,6 +16,9 @@ Welcome to the HabitAssist wiki!
 ## PROJECT MILESTONES
 1. PART - 1
    * [Team File](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt)
+2. Part - 2
+   * [Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/issues)
+
 
 
 
