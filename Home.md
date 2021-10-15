@@ -1,8 +1,8 @@
 Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 Project will be kept here.
 
-### MEMBERS
+### **Team Members**
 
-|  Member Name   |        Email         |
+|     Name       |        Email         |
 |  -----------   |    --------------    |
 | Javin Vora     | jvora@ualberta.ca    |
 | Joshua Guthrie | jdguthri@ualberta.ca |
@@ -11,13 +11,13 @@ Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 P
 | Waseem Hossain | whossain@ualberta.ca |
 | Jacob Libbus   | libbus@ualberta.ca   |
 
-### Team Meetings
+### **Team Meetings**
 * 2021-10-10
 * 2021-10-12
 * 2021-10-14
 * 2021-10-15
 
-### Project Milestones
+### **Project Milestones**
 1. Project Part 1 Deliverables
    - [Team File](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt)
 2. Project Part 2 Deliverables
