@@ -15,5 +15,8 @@ Welcome to the HabitAssist wiki!
 (TO DO)
 ## PROJECT MILESTONES
 1. PART - 1
+   * [Project Part -1](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt "Project Team File")
+
+
 
 
