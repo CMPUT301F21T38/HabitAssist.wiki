@@ -1,3 +1,4 @@
 Welcome to the HabitAssist wiki!
 
-## MEMBERS:
+## MEMBERS
+## MEETING MINUTES
