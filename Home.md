@@ -1,6 +1,6 @@
 Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 Project will be kept here.
 
-## MEMBERS
+### MEMBERS
 
 |  Member Name   |        Email         |
 |  -----------   |    --------------    |
@@ -11,14 +11,21 @@ Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 P
 | Waseem Hossain | whossain@ualberta.ca |
 | Jacob Libbus   | libbus@ualberta.ca   |
 
-## MEETING MINUTES
-(TO DO)
-## PROJECT MILESTONES
-1. Part 1
+### Team Meetings
+* 2021-10-10
+* 2021-10-12
+* 2021-10-14
+* 2021-10-15
+
+### Project Milestones
+1. Project Part 1 Deliverables
    - [Team File](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt)
-2. Part 2
+2. Project Part 2 Deliverables
    - [Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/issues)
+   - [UI Mockup]()
+   - [Storyboard]()
    - [CRC Diagrams](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart2_CRC.drawio.pdf)
+   
 
 
 
