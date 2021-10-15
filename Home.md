@@ -15,10 +15,10 @@ Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 P
 (TO DO)
 ## PROJECT MILESTONES
 1. Part 1
-   * [Team File](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt)
+   - [Team File](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/team.txt)
 2. Part 2
-   * [Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/issues)
-   * [CRC Diagrams](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart2_CRC.drawio.pdf)
+   - [Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/issues)
+   - [CRC Diagrams](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart2_CRC.drawio.pdf)
 
 
 
