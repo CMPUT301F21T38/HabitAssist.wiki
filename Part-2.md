@@ -1,3 +1,3 @@
-[add: mockup picture link] \n
-[add: storyboard picture link] \n
-[add: CRC picture link] \n
+[add: mockup picture link]
+[add: storyboard picture link] 
+[add: CRC picture link]
