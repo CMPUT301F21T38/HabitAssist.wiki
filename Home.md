@@ -1,4 +1,4 @@
-Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 Project assignments will be kept here.
+Welcome to the HabitAssist wiki! Important information/links for our CMPUT 301 Project will be kept here.
 
 ## MEMBERS
 
