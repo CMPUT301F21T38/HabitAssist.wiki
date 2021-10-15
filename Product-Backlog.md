@@ -21,26 +21,26 @@ Link to Issues backlog: https://github.com/CMPUT301F21T38/HabitAssist/issues
 ## Habit Events
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
+|    US 02.01.01   | As a user, I want to be able to record the completion of the planned Habit as a Habit Event. |   8    |   Medium  |  Incomplete  |
+|    US 02.02.01   |   As a user, my Habit Events should allow for an optional comment with a maximum limit of 20 characters or less. |  2   |   Medium   |  Incomplete   |
+|    US 02.03.01   |  As a user, my Habit Events should allow for an optional picture that can be added to show what has occurred |  1 |  High   |   Incomplete  |
+|    US 02.04.01   |  As a user, any Habit Event and its available details should be accessible to me. |  6  |   Low    |  Incomplete   |
+|    US 02.05.01   | As a user, I should be able to edit the details of my Habit Events. |   5 |  Medium  |  Incomplete   |
+|    US 02.06.01   |  As a user, I should be able to delete my Habit Events. |  5  |  Low   |  Incomplete |
 
 ## Profile
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
+|    US 03.01.01   | As a user, I should have a unique identity for identification purposes in the system. |  6 |  Medium   |  Incomplete |
 
 ## Habit Following and Sharing
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
+|    US 05.01.01   | As a user, I should be able to ask to follow other users and their habits |  4|  High  |  Incomplete |
+|    US 05.02.01   | As a user, I should be able to allow or not allow people to follow me and my habits upon request. |  4|  Medium   |  Incomplete |
+|    US 05.03.01   | As a user, I should be able to view the habits and visual indicators of the other users I follow. |  4 |  Medium   |  Incomplete |
 
 ## Geolocation and Maps
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
+|    US 06.01.01   | As a user, I want to be able to optionally mark down the location of where my Habit Event occurred. |  2 |  High  |  Incomplete |
