@@ -4,8 +4,8 @@ Completed Story Points: **50** (as of Part 3 Due Date)<br/>
 <br/>
 User Story Label Descriptions: <br/>Story points were assigned based on the assumed importance to the overall app that the functionality of the completed user story would provide (i.e. user stories that result in important core functionality that other user stories will build off of were given higher story points). Risk level indicates whether a user story is low, medium, or high risk, based on its assumed level of difficulty. Class labels are provided on the Issues page as well to organize the tasks. GitHub Projects was used to assign the user stories to group members and keep track of progress. <br/>
 <br/>
-Link to Issues backlog where user stories are kept: https://github.com/CMPUT301F21T38/HabitAssist/issues <br/>
-Link to Projects backlog where user stories are assigned and progress is monitored: https://github.com/CMPUT301F21T38/HabitAssist/projects <br/>
+Issues backlog where user stories are kept: https://github.com/CMPUT301F21T38/HabitAssist/issues <br/>
+Projects backlog where user stories are assigned and progress is monitored: https://github.com/CMPUT301F21T38/HabitAssist/projects/1 <br/>
 ## Habits
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         | Assigned To |       Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    | -------------    |   ------------------ |
