@@ -25,6 +25,11 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
    - [UI Mockup](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/HabitAssist%20Storyboard.pdf)
    - [Storyboard](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart2_HabitAssist_Figma_Storyboard.pdf)
    - [CRC Diagrams](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart2_CRC.drawio.pdf)
+3. Project Part 3 Deliverables
+   - [Updated Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/wiki/Product-Backlog)
+   - [Updated UI Mockup]()
+   - [Updated Storyboard]()
+   - [UML Diagrams]()
    
 
 
