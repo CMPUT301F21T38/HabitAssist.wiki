@@ -2,15 +2,15 @@ Total Story Points: **100** <br/>
 To Complete by Part 3 Half-way Checkpoint: 50 (Done)<br/>
 Completed Story Points: **50** (as of Part 3 Due Date)<br/>
 <br/>
-User Story Label Descriptions: <br/>Risk level indicates whether a user story is low, medium, or high risk, based on its assumed level of difficulty. Story points were assigned based on the assumed importance to the overall app that the functionality of the completed user story would provide (i.e. user stories that result in important core functionality that other user stories will build off of were given higher story points). Class labels are provided as well to organize the tasks. GitHub Projects was used to assign the user stories to group members. <br/>
+User Story Label Descriptions: <br/>Story points were assigned based on the assumed importance to the overall app that the functionality of the completed user story would provide (i.e. user stories that result in important core functionality that other user stories will build off of were given higher story points). Risk level indicates whether a user story is low, medium, or high risk, based on its assumed level of difficulty. Class labels are provided on the Issues page as well to organize the tasks. GitHub Projects was used to assign the user stories to group members and keep track of progress. <br/>
 <br/>
 Link to Issues backlog where user stories are kept: https://github.com/CMPUT301F21T38/HabitAssist/issues <br/>
 
 ## Habits
-|     User Story ID       |        Story Description         |        Story Points         |        Risk         | Assigned to |       Status         |
+|     User Story ID       |        Story Description         |        Story Points         |        Risk         | Assigned To |       Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    | -------------    |   ------------------ |
-|    US 01.01.01   |      As a user, a Habit when added should get a title, reason, and start date.    |    8    |    Low  | Whole group | Complete |
-|    US 01.02.01   |    As a user, the Habit should have a chosen set of days during the week for when it should occur.| 8  |    Low   | Whole group | Complete |
+|    US 01.01.01   |      As a user, a Habit when added should get a title, reason, and start date.    |    8    |    Low  | Whole Group | Complete |
+|    US 01.02.01   |    As a user, the Habit should have a chosen set of days during the week for when it should occur.| 8  |    Low   | Whole Group | Complete |
 |    US 01.03.01   |     As a user, the details of the Habit should be viewable. |  7  |   Low   | Waseem, Javin, and Sidhant | Complete   |
 |    US 01.04.01   | As a user, the details of the Habit should be editable after I create it. |   4    |   Medium  | Josh, Jacob, and Manan |  Complete  |
 |    US 01.05.01   |   As a user, my Habits should be deletable. |  7   |   Low   | Joshua, Jacob, and Manan | Complete   |
