@@ -29,7 +29,7 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
    - [Updated Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/wiki/Product-Backlog)
    - [Updated UI Mockup]()
    - [Updated Storyboard]()
-   - [UML Diagrams]()
+   - [UML Diagram](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/HabitAssistUML.drawio.pdf)
    
 
 
