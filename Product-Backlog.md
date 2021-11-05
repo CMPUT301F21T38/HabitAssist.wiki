@@ -9,14 +9,15 @@ Projects backlog where user stories are assigned and progress is monitored: http
 ## Habits
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         | Assigned To |       Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    | -------------    |   ------------------ |
-|    US 01.01.01   |      As a user, a Habit when added should get a title, reason, and start date.    |    8    |    Low  | Whole Group | Complete |
+|    US 01.01.01   |      As a user, a Habit when added should get a title, reason, start date, and (new) whether it is public or private.    |    8    |    Low  | Whole Group | Complete |
 |    US 01.02.01   |    As a user, the Habit should have a chosen set of days during the week for when it should occur.| 8  |    Low   | Whole Group | Complete |
 |    US 01.03.01   |     As a user, the details of the Habit should be viewable. |  7  |   Low   | Waseem, Javin, and Sidhant | Complete   |
 |    US 01.04.01   | As a user, the details of the Habit should be editable after I create it. |   4    |   Medium  | Josh, Jacob, and Manan |  Complete  |
-|    US 01.05.01   |   As a user, my Habits should be deletable. |  7   |   Low   | Joshua, Jacob, and Manan | Complete   |
+|    US 01.05.01   |   As a user, my Habits should be deletable, along with corresponding Habit Events. |  7   |   Low   | Joshua, Jacob, and Manan | Complete   |
 |    US 01.06.01   |    As a user, the title and the reason for a Habit should have a maximum limit of 20 and 30 characters respectively.|  5 |  Medium    |  Joshua, Jacob, and Manan | Complete  |
 |    US 01.07.01   |    As a user, I want to see scheduled Habits for today. |  7  |   Low    | Waseem, Javin, and Sidhant |  Complete   |
 |    US 01.08.01   |    As a user, I should be able to see a list of all my Habits. |   4  |  Low  | Waseem, Javin, and Sidhant | Complete   |
+|    US 01.08.02   |    As a user, I should be able to reorder my list of habits. |     |  Medium  | Not Assigned | Incomplete   |
 |    US 01.09.01   |   As a user, there should be some sort of visual identifier showing me how well I am doing following my Habits.|  3  |  High   | Not Assigned Yet | Incomplete |
 
 
@@ -26,6 +27,7 @@ Projects backlog where user stories are assigned and progress is monitored: http
 |    US 02.01.01   | As a user, I want to be able to record the completion of the planned Habit as a Habit Event. |   8    |   Medium  |  Incomplete  |
 |    US 02.02.01   |   As a user, my Habit Events should allow for an optional comment with a maximum limit of 20 characters or less. |  2   |   Medium   |  Incomplete   |
 |    US 02.03.01   |  As a user, my Habit Events should allow for an optional picture that can be added to show what has occurred |  1 |  High   |   Incomplete  |
+|    US 02.03.02   |  As a user, my Habit Events optional picture should be able to be taken with the camera within the app. |   |  High   |   Incomplete  |
 |    US 02.04.01   |  As a user, any Habit Event and its available details should be accessible to me. |  6  |   Low    |  Incomplete   |
 |    US 02.05.01   | As a user, I should be able to edit the details of my Habit Events. |   5 |  Medium  |  Incomplete   |
 |    US 02.06.01   |  As a user, I should be able to delete my Habit Events. |  5  |  Low   |  Incomplete |
@@ -38,11 +40,12 @@ Projects backlog where user stories are assigned and progress is monitored: http
 ## Habit Following and Sharing
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
-|    US 05.01.01   | As a user, I should be able to ask to follow other users and their habits |  4|  High  |  Incomplete |
-|    US 05.02.01   | As a user, I should be able to allow or not allow people to follow me and my habits upon request. |  4|  Medium   |  Incomplete |
-|    US 05.03.01   | As a user, I should be able to view the habits and visual indicators of the other users I follow. |  4 |  Medium   |  Incomplete |
+|    US 05.01.01   | As a user, I should be able to ask to follow other users and their public habits |  4|  High  |  Incomplete |
+|    US 05.02.01   | As a user, I should be able to allow or not allow people to follow me and my public habits upon request. |  4|  Medium   |  Incomplete |
+|    US 05.03.01   | As a user, I should be able to view the public habits and visual indicators of the other users I follow. |  4 |  Medium   |  Incomplete |
 
 ## Geolocation and Maps
 |     User Story ID       |        Story Description         |        Story Points         |        Risk         |        Status         |
 |    ------------------   |    --------------------------    |      -------------------    |    -------------    |    ------------------ |
 |    US 06.01.01   | As a user, I want to be able to optionally mark down the location of where my Habit Event occurred. |  2 |  High  |  Incomplete |
+|    US 06.01.02  | As a user, I want the location for a Habit Event to be specified using a map within the app, with the current phone position as the default location. |  |  High  |  Incomplete |
