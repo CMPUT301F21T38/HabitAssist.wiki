@@ -31,10 +31,10 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
    - [Updated Storyboard](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/ProjectPart3_HabitAssist_Figma_Storyboard.pdf)
    - [UML Diagram](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/HabitAssistUML.drawio.pdf)
 4. Project Part 4 (Final Product) Deliverables
-   - [Updated Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/wiki/Product-Backlog)
-   - [Updated UI Mockup]()
-   - [Updated Storyboard]()
-   - [UML Diagram]()
+   - [Final Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/wiki/Product-Backlog)
+   - [Final UI Mockup]()
+   - [Final Storyboard]()
+   - [Final UML Diagram]()
    
 
 
