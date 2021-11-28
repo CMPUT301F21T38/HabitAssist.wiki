@@ -1,5 +1,5 @@
 Total Story Points: **100** <br/>
-To Complete by Part 3 Half-way Checkpoint: 50 (Done)<br/>
+Part 3 Half-way Checkpoint: 50 (Done)<br/>
 Completed Story Points: **100** (as of Part 4 Due Date, all user stories completed)<br/>
 <br/>
 User Story Notes and Label Descriptions: <br/>Story points were assigned based on the assumed importance to the overall app that the functionality of the completed user story would provide (i.e. user stories that result in important core functionality that other user stories will build off of were given higher story points). Risk level indicates whether a user story is low, medium, or high risk, based on its assumed level of difficulty. Along with the risk and story point labels, Class labels are provided on the Issues page to organize the tasks. GitHub Projects was used to assign the user stories to group members and keep track of progress. <br/>
