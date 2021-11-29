@@ -1,4 +1,3 @@
-November 28, 2021 Group Meeting <br/>
 Members that attended: Waseem, Joshua, Jacob, Manan <br/>
 Work done: <br/>
 * Finished geolocation for Habit Events using Google Maps
