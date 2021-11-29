@@ -1,4 +1,4 @@
-Members that attended: Waseem, Joshua, Jacob, Manan, Javin, Sidhant <br/>
+Members that attended: Waseem, Joshua, Jacob, Javin, Sidhant <br/>
 Work done:
 * Discussed Part 3 feedback with the TA
 * Gave TA update on the code
