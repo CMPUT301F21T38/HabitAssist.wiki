@@ -44,7 +44,7 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
    - [Final Product Backlog](https://github.com/CMPUT301F21T38/HabitAssist/wiki/Product-Backlog)
    - [Final UI Mockup](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/Final_UI_Mockup.pdf)
    - [Final Storyboard](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/Final_Storyboard.pdf)
-   - [Final UML Diagram]()
+   - [Final UML Diagram](https://github.com/CMPUT301F21T38/HabitAssist/blob/main/doc/HabitAssistUML.pdf)
    
 
 
