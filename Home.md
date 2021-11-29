@@ -17,6 +17,8 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
 * 2021-10-14
 * 2021-10-15
 * [2021-11-18](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-18-Group-Meeting)
+* [2021-11-20](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-20-Group-Meeting)
+* [2021-11-21](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-21-Group-Meeting)
 * [2021-11-22](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-22-Group-Meeting)
 * [2021-11-23](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-23-Group-Meeting)
 * [2021-11-24](https://github.com/CMPUT301F21T38/HabitAssist/wiki/November-24-Group-Meeting)
