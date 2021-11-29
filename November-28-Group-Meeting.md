@@ -5,3 +5,4 @@ Work done:
 * Cleaned up UI
 * Fixed a few simple bugs
 * Discussed plan for finishing up the project requirements
+* Updated product backlog
