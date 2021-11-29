@@ -1,4 +1,4 @@
-Attended: Waseem, Josh, Jacob, Javin, Manan, Sidhant
+Attended: Waseem, Josh, Jacob, Javin, Manan, Sidhant <br/>
 Worked on:
 * Demo for Part 3
 * Updated TA on progress and plan for final part
