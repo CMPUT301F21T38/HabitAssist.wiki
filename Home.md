@@ -11,7 +11,7 @@ Welcome to the HabitAssist wiki! Important information and project milestone del
 | Waseem Hossain | whossain@ualberta.ca |
 | Jacob Libbus   | libbus@ualberta.ca   |
 
-### **Team Meetings**
+### **Team Meeting Minutes**
 * 2021-10-10
 * 2021-10-12
 * 2021-10-14
