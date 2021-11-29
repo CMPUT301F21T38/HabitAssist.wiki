@@ -1,5 +1,5 @@
 Members that attended: Waseem, Joshua, Jacob, Manan <br/>
-Work done: <br/>
+Work done:
 * Finished geolocation for Habit Events using Google Maps
 * Finished up reordering of tasks
 * Cleaned up UI
